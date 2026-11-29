@@ -1,0 +1,89 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+/*  A stylre zakariya ka name hay */
+.animated-text {
+  height: 115px;
+  background-color: #ffffff;
+}
+
+.animated-text svg {
+  display: block;
+  width: 50%;
+  height: 80%;
+  overflow: visible;
+}
+
+.animated-text text {
+  font-family: "Russo One", sans-serif;
+  font-size: 50px;
+  fill: #488acc;
+  stroke: #365fa0;
+  stroke-width: 2;
+  animation: stroke-draw 5s ease-in-out infinite alternate;
+}
+
+/* the outline is drawn first, then the letters fill in */
+@keyframes stroke-draw {
+  0% {
+    fill: rgba(72, 138, 204, 0);
+    stroke: rgba(54, 95, 160, 1);
+    stroke-dasharray: 0 50%;
+    stroke-dashoffset: 25%;
+    stroke-width: 2;
+  }
+  70% {
+    fill: rgba(72, 138, 204, 0);
+    stroke: rgba(54, 95, 160, 1);
+  }
+  80% {
+    fill: rgba(72, 138, 204, 0);
+    stroke: rgba(54, 95, 160, 1);
+    stroke-width: 3;
+  }
+  100% {
+    fill: rgba(72, 138, 204, 1);
+    stroke: rgba(54, 95, 160, 0);
+    stroke-dasharray: 50% 0;
+    stroke-dashoffset: -25%;
+    stroke-width: 0;
+  }
+}
+
+/* people who ask for less motion get the finished text straight away */
+@media (prefers-reduced-motion: reduce) {
+  .animated-text text {
+    animation: none;
+  }
+}
+/*  A section ka style hay */
+#section{
+    width: 100%;
+    height: 450px;
+    border: 2px solid red;
+    display: flex;
+    flex-wrap: wrap;
+      gap: 20px;
+    align-items: center;
+    margin: 0 auto;
+    background-color: rgb(88,55,0); 
+}
+.zak{
+  margin: 0 auto;
+  width: 21%;
+  height: 280px;
+  border: 2px solid black;
+  padding: 15px;
+  gap: 20px;
+  text-align: justify;
+  background-color: rgb(80, 45, 0);
+  color:  white;
+  box-shadow: 2px 2px 100px 2px rgb(10, 5, 0);
+}
+.zak::first-letter{
+  font-size: 40px;
+  color: red;
+}
