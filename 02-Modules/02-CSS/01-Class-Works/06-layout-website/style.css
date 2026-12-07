@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box{
+    width: 150px;
+    height: 150px;
+    border: 2px solid red;
+    border-radius: 50%;
+    z-index: 2;
+}
+.box1{
+    background-color: red;
+}
+.box2{
+    background-color: blue;
+    position: relative;
+    right: 60px;
+    z-index: 1;
+}
+.box3{
+    background-color: black;
+    position: relative;
+    right: 250px;
+    top: 60px;
+    z-index: 0;
+}
