@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 98.8vw;
+    height: 100vh;
+   background-color: gainsboro; 
+}
+.container1{
+    width: 98.8vw;
+    height: 100vh;
+    background-image: url("https://plus.unsplash.com/premium_photo-1664547606209-fb31ec979c85?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:fixed ;
+}
+.container2{
+    width: 98.8vw;
+    height: 100vh;
+    background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(162, 99, 168, 1) 49%, rgba(0, 212, 255, 1) 88%);
+
+}
