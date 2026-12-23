@@ -1,0 +1,27 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* A margin our padding wala kaam hay  Css ka*/
+p{
+    width: 300px;
+    height: 200px;
+    border: 2px solid red;
+    padding: 5px ;
+    margin:5px;
+}
+/*  A ower flow ka kaam ower proferty */
+#pera{
+    min-width: 100px;
+    height: 80px;
+    overflow: scroll;
+}
+/*  A sodo element ka kaam hay first element ko bara karna our first file line ko style karna */
+#p{
+    border-style:2px  solid black;
+}
+#p::first-letter{
+  font-size: 60px;
+}
