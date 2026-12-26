@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* header styling start  */
+header{
+    background-color: bisque;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    align-items: center;
+
+}
+ul{
+    display: flex;
+    gap: 65px;
+}
+li{
+    list-style: none;
+}
+ul li a{
+    text-decoration: none;
+    font-size: 20px;
+}
+ul li a:hover{
+  color: rgb(58, 14, 14);
+  text-decoration: underline 2px solid black;
+}
+header h1{
+    text-transform:uppercase;
+    font-size: 30px;
+
+}
+button{
+    font-size: 25px;
+    padding: 10px 15px;
+    border-radius: 50px;
+    border: none;
+    background: rgb(255, 236, 200);
+
+}
+button:hover{
+    background: wheat;
+    cursor: pointer;
+}
+/* header styling end */
+
+
+/*  main styling start */
+  .container-hero{
+    width: 100vw;
+    height: 88vh;
+    background-image: url("./Images/image1.jfif");
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  }
+  .container-hero h1{
+    color: white;
+    text-transform: uppercase;
+    text-shadow: 0px 0px 1px red ;
+  }
+    .container-hero h1:hover{
+        color: none;
+        cursor: pointer;
+        /* text-shadow: 2px 0px black,
+                     2px 0px black, 
+                    -2px  0px black,
+                    -2px 0px black; */
+    }
+/*  main styling end */
