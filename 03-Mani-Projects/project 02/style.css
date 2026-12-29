@@ -52,7 +52,7 @@ button:hover{
 #hero-contianer{
     width: 100%;
     height: 87vh;
-    background-image: url("./images/image1.jfif");
+    background-image: url("./images/hero-section.jpg");
     background-size: cover;
     background-position: center center;
 }
@@ -276,6 +276,7 @@ button:hover{
 }
 .travaler-two .img img{
     border-radius: 50px;
+    box-shadow: 0px 0px 4px black;
 }
 .travaler-two i{
     color: orange;
@@ -301,3 +302,67 @@ button:hover{
     border-radius: 15px;
 }
 /* TRavaler section syling end */
+
+/* footer styling start */
+  #footer{
+    background-color:  rgb(21, 21, 80) ;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+
+}
+#footer .footer-one{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    
+}
+ .footer-one .one{
+    width: 30%;
+    box-shadow: none;
+    /* border: 2px solid red; */
+
+}
+.one>h1{
+    color: white;
+    text-align: start;
+    font-size: 38px;
+}
+ #footer .footer-one .one>p{
+    color: white;
+    margin-top: 20px;
+    text-align: start;
+    font-size: 20px;
+}
+.footer-one .two{
+    width: 30%;
+    box-shadow: none;
+    /* border: 2px solid red; */
+}
+.two>h1{
+font-size: 38px;
+ color: white;
+ text-align: start;
+}
+.two>ul{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.two ul li>a{
+    color:rgb(199, 236, 224);
+}
+.two ul li>a:hover{
+    color: orange;
+}
+.footer-one .three{
+    width: 30%;
+    box-shadow: none;
+    /* border: 2px solid red; */
+}
+.footer-one .three>h1{
+    color: white;
+    font-size: 38px;
+    text-align: start;
+}
+/* footer styling start */
