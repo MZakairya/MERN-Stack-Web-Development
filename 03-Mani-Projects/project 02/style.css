@@ -365,4 +365,27 @@ font-size: 38px;
     font-size: 38px;
     text-align: start;
 }
+.footer-one .three a>img{
+    display:inline-block;
+    gap: 50px;
+    margin-top: 20px;
+}
+hr{
+    color: white;
+    height: 5px;
+    background-color: white;
+}
+.footer-two{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 100px;
+}
+
+.footer-two>p{
+    color: white;
+}
+
+.footer-two>pre{
+    color: white;
+}
 /* footer styling start */
